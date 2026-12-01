@@ -49,6 +49,7 @@ A collection of awesome platforms, blogs, documents, books, resources and cool s
  * [CyberPython](https://pythoncyber.go.ro) A hands on platform where you have to do your own research in order to solve challenges using little guidance and tips.
  * [OnlySecurity](https://onlysecurity.com/learning-paths/) Free hands-on courses and learning paths on lock picking with SPARROWS, Proxmark RFID, Hak5 Wi-Fi and USB implant tools, and Electronic Cats IoT hardware. Free account required.
  * [pwn.guide](https://pwn.guide/) Hands-on ethical hacking tutorials on web, wireless and hardware hacking, forensics and defense, about 60 of them free; paid plans add CompTIA Security+ and PenTest+ training.
+ * [SOC Home Lab](https://szzxli.github.io/soc-home-lab/web/?ref=gh-dhotrey) - Free MIT-licensed blue-team labs on synthetic data: CISA KEV hunt packs, a CloudTrail IOC analyzer with an in-browser demo, phishing analysis, and ELF binary triage.
  
   
  *  [Web Application Exploits and Defenses](https://google-gruyere.appspot.com/)This codelab is built around **Gruyere** /ɡruːˈjɛər/ - a small, cheesy web application that allows its users to publish snippets of text and store assorted files. "Unfortunately," Gruyere has multiple security bugs ranging from cross-site scripting and cross-site request forgery, to information disclosure, denial of service, and remote code execution. The goal of this codelab is to guide you through discovering some of these bugs and learning ways to fix them both in Gruyere and in general.
