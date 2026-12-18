@@ -139,6 +139,7 @@ We've gathered some useful resources to get your started on your bug bounty jour
 
 - [Poszo Next.js Security Headers Starter](https://github.com/poszothebuilder/poszo-nextjs-security-headers) - Dependency-free Next.js security headers baseline with conservative defaults and a production verifier.
 - [Whatoblock](https://whatoblock.com/) - IP lookups from a honeypot network showing which addresses scan the internet, the ports they target, and whether they are botnet, proxy or Tor exit hosts
+- [MaxGrowth AI Visibility Test](https://maxgrowth.ai/en/research/ai-visibility-test.html) - Free, no-login Generative Engine Optimization (GEO) & AI search visibility audit tool for testing brand citations and crawler exposure across major LLMs.
 
 ## CTF's
  *  [https://ctftime.org/](https://ctftime.org/) 
