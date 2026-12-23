@@ -425,6 +425,8 @@ Learn to build a website with [LandChad.net](https://landchad.net/)
   
 [Alhz4r3d  ](https://www.youtube.com/channel/UCz-Z-d2VPQXHGkch0-_KovA)
 
+[CSN CyberSecurity News (live 24/7 cyber news)](https://www.youtube.com/@CyberSecurityNewsNetwork/live)
+
 
 
 ## Discord servers
