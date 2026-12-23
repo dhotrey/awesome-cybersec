@@ -391,6 +391,7 @@ Learn to build a website with [LandChad.net](https://landchad.net/)
   *  [You'll find majority of the books you're looking for here](https://b-ok.global/)
   *  [ssh-audit](https://github.com/jtesta/ssh-audit)
   *  [Secure your linux install](https://www.reddit.com/r/linux/comments/ns7r7o/a_complete_yet_beginner_friendly_guide_on_how_to/)
+  *  [Linux hardening, threat model first](https://secure-os.org/articles/linux-hardening/) - sysctl, kernel parameters, AppArmor vs SELinux and verified boot, with what each measure actually protects against
   *  [Awesome-Linux-Software](https://github.com/luong-komorebi/Awesome-Linux-Software)
   *  [Twitter-geolocate](https://github.com/davidkowalk/twitter_geolocate)
   *  [Linux training academy](https://www.linuxtrainingacademy.com/)
