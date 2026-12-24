@@ -106,6 +106,7 @@ We've gathered some useful resources to get your started on your bug bounty jour
 - [InsiderPhD](https://www.youtube.com/c/InsiderPhD) 
 - [Series for new bug hunters](https://www.youtube.com/playlist?list=PLbyncTkpno5FAC0DJYuJrEqHSMdudEffw) 
 - [Jhaddix](https://www.youtube.com/c/jhaddix) 
+- [Lynx Tech Blog — Security Research](https://blog.lynxflow.co/en/categories/security-research/) - Bilingual security research, AI systems hardening, and defensive open-source tooling notes (RSS available).
 
 ### Posts from Hacker101 members on how to get started hacking 
  - [zonduu](https://medium.com/@zonduu/bug-bounty-beginners-guide-683e9d567b9f) 
