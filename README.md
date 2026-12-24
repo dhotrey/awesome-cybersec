@@ -125,6 +125,7 @@ We've gathered some useful resources to get your started on your bug bounty jour
 - [https://pentestbox.org/](https://pentestbox.org/)
 - [Notes , tons of notes](https://enotes.nickapic.com/)
 - [Writehat : A pentest reporting tool written in Python. Free yourself from Microsoft Word.](https://github.com/blacklanternsecurity/writehat)
+- [PDF Redaction Leak Checker (MIT)](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/) — Zero-upload browser diagnostic and [25-fixture open-source CLI suite](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark) for auditing PDFs locally for fake black-box redaction leaks, hidden metadata, and incremental save history.
 - [OSINT4ALL](https://start.me/p/L1rEYQ/osint4all)
 - [Shadrak : Shadrak is a script to generate decompression bomb in various formats.](https://gitlab.com/brn1337/shadrak)
 - [Fish: a phishing tool](https://github.com/aarav2you/Fish/)
