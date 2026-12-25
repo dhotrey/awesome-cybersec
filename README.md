@@ -142,6 +142,7 @@ We've gathered some useful resources to get your started on your bug bounty jour
 
 - [Poszo Next.js Security Headers Starter](https://github.com/poszothebuilder/poszo-nextjs-security-headers) - Dependency-free Next.js security headers baseline with conservative defaults and a production verifier.
 - [Whatoblock](https://whatoblock.com/) - IP lookups from a honeypot network showing which addresses scan the internet, the ports they target, and whether they are botnet, proxy or Tor exit hosts
+- [NyxGuard](https://platform.nyxsynth.com/nyxguard) - Free live TLS and post-quantum readiness scanner that inspects domain X.509 certificate chains and cipher suites and exports standard CycloneDX 1.6 CBOM JSON.
 
 ## CTF's
  *  [https://ctftime.org/](https://ctftime.org/) 
