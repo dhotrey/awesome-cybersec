@@ -142,6 +142,7 @@ We've gathered some useful resources to get your started on your bug bounty jour
 
 - [Poszo Next.js Security Headers Starter](https://github.com/poszothebuilder/poszo-nextjs-security-headers) - Dependency-free Next.js security headers baseline with conservative defaults and a production verifier.
 - [Whatoblock](https://whatoblock.com/) - IP lookups from a honeypot network showing which addresses scan the internet, the ports they target, and whether they are botnet, proxy or Tor exit hosts
+- [RedactMint](https://redactmint.pages.dev/) - Zero-upload, browser-only PII and secret redactor for AI prompts, logs, `.env` files, and CSV exports with Luhn/IBAN checksum validation, column-level CSV masking, and reversible local placeholder restore; free, no sign-up required.
 
 ## CTF's
  *  [https://ctftime.org/](https://ctftime.org/) 
