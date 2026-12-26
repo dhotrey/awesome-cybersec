@@ -143,6 +143,8 @@ We've gathered some useful resources to get your started on your bug bounty jour
 - [Poszo Next.js Security Headers Starter](https://github.com/poszothebuilder/poszo-nextjs-security-headers) - Dependency-free Next.js security headers baseline with conservative defaults and a production verifier.
 - [Whatoblock](https://whatoblock.com/) - IP lookups from a honeypot network showing which addresses scan the internet, the ports they target, and whether they are botnet, proxy or Tor exit hosts
 
+- [Dependency Radar](https://github.com/phil-on1407/dependency-radar) - Local-first SCA CLI for npm, Python and Cargo that traces each vulnerable dependency copy to the direct dependency you control, with CycloneDX SBOM and SARIF output.
+
 ## CTF's
  *  [https://ctftime.org/](https://ctftime.org/) 
  *  [https://ctf.hackthebox.eu/ctfs](https://ctf.hackthebox.eu/ctfs)
