@@ -142,6 +142,7 @@ We've gathered some useful resources to get your started on your bug bounty jour
 
 - [Poszo Next.js Security Headers Starter](https://github.com/poszothebuilder/poszo-nextjs-security-headers) - Dependency-free Next.js security headers baseline with conservative defaults and a production verifier.
 - [Whatoblock](https://whatoblock.com/) - IP lookups from a honeypot network showing which addresses scan the internet, the ports they target, and whether they are botnet, proxy or Tor exit hosts
+- [PayPageGuard](https://github.com/Maffiay/paypage-guard-action) - Zero-dependency MIT Node.js 24 GitHub Action and [browser PCI 6.4.3 script checker](https://maffiay.github.io/outbound-armor-b2b-domain-kyb-mcp/tools/pci-643-script-checker/) that statically audits payment templates for PCI-DSS v4.0.1 Req 6.4.3 script authorization inventories, SRI/CSP linting, and scheduled SHA-384 tamper drift.
 
 ## CTF's
  *  [https://ctftime.org/](https://ctftime.org/) 
