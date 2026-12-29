@@ -36,13 +36,12 @@ A collection of awesome platforms, blogs, documents, books, resources and cool s
  * [Linux Privilige escalation Cheatsheet](https://github.com/Ignitetechnologies/Linux-Privilege-Escalation)
  * [Privilige escalation](https://github.com/Ignitetechnologies/Privilege-Escalation)
  * [corelan: exploit-writing-tutorial-part-1-stack-based-overflows](https://www.corelan.be/index.php/2009/07/19/exploit-writing-tutorial-part-1-stack-based-overflows/)
- * [https://scs.hacking-lab.com/](https://scs.hacking-lab.com/)
+ * [Hacking-Lab](https://www.hacking-lab.com/)
  * [Malware Noob2Ninja course](https://www.youtube.com/watch?v=GE_aSVq8ZnQ&list=PLiFO-R_BI-kAqDPqtnOq2n70mtAZ6xg5N)
  * [n3t2.3c](https://nets.ec/Main_Page)
  * [Hacking-cisco](https://hackingcisco.blogspot.com/)
  * [Open security training](https://opensecuritytraining.info/Training.html)
  * [Pentest standard](http://www.pentest-standard.org/index.php/Main_Page)
- * [Security-tube](http://www.securitytube.net/)
  * [Binary Analysis course](https://maxkersten.nl/binary-analysis-course/)
  * [https://training.zempirians.com/start/here](https://training.zempirians.com/start/here)
  * [Pwncollege](https://pwn.college/) pwn.college is a first-stage education platform for students (and other interested parties) to learn about, and practice, core cybersecurity concepts in a hands-on fashion. It is designed to take a “white belt” in cybersecurity to becoming a “blue belt”, able to approach (simple) CTFs and wargames. The philosophy of pwn.college is “practice makes perfect”.
@@ -50,6 +49,7 @@ A collection of awesome platforms, blogs, documents, books, resources and cool s
  * [OnlySecurity](https://onlysecurity.com/learning-paths/) Free hands-on courses and learning paths on lock picking with SPARROWS, Proxmark RFID, Hak5 Wi-Fi and USB implant tools, and Electronic Cats IoT hardware. Free account required.
  * [pwn.guide](https://pwn.guide/) Hands-on ethical hacking tutorials on web, wireless and hardware hacking, forensics and defense, about 60 of them free; paid plans add CompTIA Security+ and PenTest+ training.
  * [SOC Home Lab](https://szzxli.github.io/soc-home-lab/web/?ref=gh-dhotrey) - Free MIT-licensed blue-team labs on synthetic data: CISA KEV hunt packs, a CloudTrail IOC analyzer with an in-browser demo, phishing analysis, and ELF binary triage.
+ * [Codelivly](https://codelivly.com/practice) - Free guided labs, incident simulations and beginner CTF challenges in the browser. Account needed.
  
   
  *  [Web Application Exploits and Defenses](https://google-gruyere.appspot.com/)This codelab is built around **Gruyere** /ɡruːˈjɛər/ - a small, cheesy web application that allows its users to publish snippets of text and store assorted files. "Unfortunately," Gruyere has multiple security bugs ranging from cross-site scripting and cross-site request forgery, to information disclosure, denial of service, and remote code execution. The goal of this codelab is to guide you through discovering some of these bugs and learning ways to fix them both in Gruyere and in general.
@@ -157,7 +157,7 @@ We've gathered some useful resources to get your started on your bug bounty jour
  *  [Root-me](https://www.root-me.org/?lang=en)  
  *  [Smash the stack](http://smashthestack.org/wargames.html)
  *  [Cryptohack.org](https://cryptohack.org/)
- *  [PicoCTF](https://www.picoctf.org/)
+ *  [CyLab Security Academy](https://cylabacademy.org) (formerly picoCTF)
  *  [CMDchallenge](https://cmdchallenge.com/)
  *  [Defend the web](https://defendtheweb.net/)
  *  [ChaosVPN](https://wiki.hamburg.ccc.de/ChaosVPN)
