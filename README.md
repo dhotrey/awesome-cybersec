@@ -287,6 +287,7 @@ We've gathered some useful resources to get your started on your bug bounty jour
 * [Osint framework](https://osintframework.com/)
 * [Getting started with OSINT](https://www.reddit.com/r/OSINT/comments/e78he1/osint_for_beginners_part_1_introduction/?utm_source=share&utm_medium=web2x&context=3) 
 * [Vulnhub resources](https://www.vulnhub.com/resources/)
+* [FortHire Cybersecurity Jobs](https://github.com/forthire/cybersecurity-jobs?utm_source=awesome-cybersec&utm_medium=directory&utm_campaign=directories-20261230) - Free list of US cybersecurity openings with posted pay, updated daily.
 
 
 ## Programing resources 
